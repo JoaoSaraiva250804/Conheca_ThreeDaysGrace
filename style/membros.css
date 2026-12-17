@@ -1,0 +1,53 @@
+body {
+  background-color: black;
+}
+
+header a {
+  color: red;
+  text-decoration: none;
+  font-size: 30px;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.membro {
+  border: 2px solid red;
+  border-radius: 15px;
+  padding: 25px;
+  width: 700px;
+  text-align: center;
+  color: white;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.membro img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.membro h1{
+  grid-column: 2;
+  margin: 5px;
+}
+
+.membro h2 {
+  color: red;
+}
+
+.membro p {
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+a{
+  color: red;
+  text-decoration: none;
+}
